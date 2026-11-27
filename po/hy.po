@@ -2,37 +2,45 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-09 19:07+0000\n"
+"PO-Revision-Date: 2026-11-28 21:04+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/wingpanel/"
+"nightlight/hy/>\n"
+"Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: src/Indicator.vala:106
 msgid "Night Light is on"
-msgstr ""
+msgstr "Գիշերային լույսը միացված է"
 
 #: src/Indicator.vala:107
 msgid "Middle-click to snooze"
-msgstr ""
+msgstr "Ժամանակավորապես անջատելու համար սեղմեք մկնիկի միջին կոճակով"
 
 #: src/Indicator.vala:110
 msgid "Night Light is snoozed"
-msgstr ""
+msgstr "Գիշերային լույսը ժամանակավորապես անջատված է"
 
 #: src/Indicator.vala:111
 msgid "Middle-click to enable"
-msgstr ""
+msgstr "Միացնելու համար սեղմեք մկնիկի միջին կոճակով"
 
 #: src/Widgets/PopoverWidget.vala:17
 msgid "Disabled until sunrise"
-msgstr ""
+msgstr "Անջատված է մինչև արևածագ"
 
 #: src/Widgets/PopoverWidget.vala:19
 msgid "Disabled until tomorrow"
-msgstr ""
+msgstr "Անջատված է մինչև վաղը"
 
 #: src/Widgets/PopoverWidget.vala:44
 msgid "Snooze Night Light"
-msgstr ""
+msgstr "Ժամանակավորապես անջատել գիշերային լույսը"
 
 #: src/Widgets/PopoverWidget.vala:77
 msgid "Night Light Settings…"
-msgstr ""
+msgstr "Գիշերային լույսի կարգավորումներ…"
