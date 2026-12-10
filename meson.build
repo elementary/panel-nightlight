@@ -1,7 +1,7 @@
 project(
     'nightlight',
     'vala', 'c',
-    version: '2.1.3',
+    version: '9.0.0',
     meson_version: '>= 0.58.0'
 )
 
