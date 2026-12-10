@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-10 18:56+0000\n"
-"PO-Revision-Date: 2026-11-28 21:05+0000\n"
-"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"PO-Revision-Date: 2026-12-11 19:04+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-"
+"autotranslate@weblate.org>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/wingpanel/"
 "indicator-nightlight-extra/hy/>\n"
 "Language: hy\n"
@@ -35,7 +36,7 @@ msgstr "elementary, Inc."
 
 #: data/nightlight.metainfo.xml.in:36
 msgid "Minor updates:"
-msgstr ""
+msgstr "Փոքր թարմացումներ՝"
 
 #: data/nightlight.metainfo.xml.in:38 data/nightlight.metainfo.xml.in:45
 #: data/nightlight.metainfo.xml.in:52 data/nightlight.metainfo.xml.in:61
