@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 19:07+0000\n"
+"POT-Creation-Date: 2026-12-10 18:56+0000\n"
 "PO-Revision-Date: 2024-08-07 18:17+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Occitan <https://l10n.elementary.io/projects/wingpanel/"
@@ -31,20 +31,24 @@ msgstr ""
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/nightlight.metainfo.xml.in:36 data/nightlight.metainfo.xml.in:43
-#: data/nightlight.metainfo.xml.in:52 data/nightlight.metainfo.xml.in:60
-#: data/nightlight.metainfo.xml.in:66
+#: data/nightlight.metainfo.xml.in:36
+msgid "Minor updates:"
+msgstr ""
+
+#: data/nightlight.metainfo.xml.in:38 data/nightlight.metainfo.xml.in:45
+#: data/nightlight.metainfo.xml.in:52 data/nightlight.metainfo.xml.in:61
+#: data/nightlight.metainfo.xml.in:69 data/nightlight.metainfo.xml.in:75
 msgid "Updated translations"
 msgstr "Mesas a jorn de las traduccions"
 
-#: data/nightlight.metainfo.xml.in:42
+#: data/nightlight.metainfo.xml.in:51
 msgid "Increase the maximum possible display warmth"
 msgstr ""
 
-#: data/nightlight.metainfo.xml.in:58
+#: data/nightlight.metainfo.xml.in:67
 msgid "Show tooltip on hover"
 msgstr ""
 
-#: data/nightlight.metainfo.xml.in:59
+#: data/nightlight.metainfo.xml.in:68
 msgid "Performance improvements"
 msgstr "Melhoraments de la performanças"

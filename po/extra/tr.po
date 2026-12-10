@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 19:07+0000\n"
+"POT-Creation-Date: 2026-12-10 18:56+0000\n"
 "PO-Revision-Date: 2021-07-16 15:40+0000\n"
 "Last-Translator: Özgür Baskin <queeup@zoho.com>\n"
 "Language-Team: Turkish <https://l10n.elementary.io/projects/wingpanel/"
@@ -31,20 +31,24 @@ msgstr "Gece ışığının sıcaklığını kolayca ayarlayın veya erteleyin"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/nightlight.metainfo.xml.in:36 data/nightlight.metainfo.xml.in:43
-#: data/nightlight.metainfo.xml.in:52 data/nightlight.metainfo.xml.in:60
-#: data/nightlight.metainfo.xml.in:66
+#: data/nightlight.metainfo.xml.in:36
+msgid "Minor updates:"
+msgstr ""
+
+#: data/nightlight.metainfo.xml.in:38 data/nightlight.metainfo.xml.in:45
+#: data/nightlight.metainfo.xml.in:52 data/nightlight.metainfo.xml.in:61
+#: data/nightlight.metainfo.xml.in:69 data/nightlight.metainfo.xml.in:75
 msgid "Updated translations"
 msgstr "Çeviriler güncellendi"
 
-#: data/nightlight.metainfo.xml.in:42
+#: data/nightlight.metainfo.xml.in:51
 msgid "Increase the maximum possible display warmth"
 msgstr ""
 
-#: data/nightlight.metainfo.xml.in:58
+#: data/nightlight.metainfo.xml.in:67
 msgid "Show tooltip on hover"
 msgstr "Üzerine gelindiğinde araç ipucunu göster"
 
-#: data/nightlight.metainfo.xml.in:59
+#: data/nightlight.metainfo.xml.in:68
 msgid "Performance improvements"
 msgstr "Performans iyileştirmeleri"

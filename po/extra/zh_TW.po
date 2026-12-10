@@ -7,12 +7,12 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 19:07+0000\n"
+"POT-Creation-Date: 2026-12-10 18:56+0000\n"
 "PO-Revision-Date: 2025-06-10 19:55+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
-"l10n.elementaryos.org/projects/wingpanel/indicator-nightlight-extra/zh_Hant/>"
-"\n"
+"l10n.elementaryos.org/projects/wingpanel/indicator-nightlight-extra/zh_Hant/"
+">\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -32,20 +32,24 @@ msgstr "從面板輕易暫時停用或調整夜光色溫"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/nightlight.metainfo.xml.in:36 data/nightlight.metainfo.xml.in:43
-#: data/nightlight.metainfo.xml.in:52 data/nightlight.metainfo.xml.in:60
-#: data/nightlight.metainfo.xml.in:66
+#: data/nightlight.metainfo.xml.in:36
+msgid "Minor updates:"
+msgstr ""
+
+#: data/nightlight.metainfo.xml.in:38 data/nightlight.metainfo.xml.in:45
+#: data/nightlight.metainfo.xml.in:52 data/nightlight.metainfo.xml.in:61
+#: data/nightlight.metainfo.xml.in:69 data/nightlight.metainfo.xml.in:75
 msgid "Updated translations"
 msgstr "翻譯更新"
 
-#: data/nightlight.metainfo.xml.in:42
+#: data/nightlight.metainfo.xml.in:51
 msgid "Increase the maximum possible display warmth"
 msgstr "提高最高可供使用的顯示器色溫"
 
-#: data/nightlight.metainfo.xml.in:58
+#: data/nightlight.metainfo.xml.in:67
 msgid "Show tooltip on hover"
 msgstr "滑鼠停駐時顯示工具提示"
 
-#: data/nightlight.metainfo.xml.in:59
+#: data/nightlight.metainfo.xml.in:68
 msgid "Performance improvements"
 msgstr "效能改善"
