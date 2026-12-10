@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 19:07+0000\n"
+"POT-Creation-Date: 2026-12-10 18:56+0000\n"
 "PO-Revision-Date: 2026-07-26 19:01+0000\n"
 "Last-Translator: Jim Spentzos <jimspentzos2000@gmail.com>\n"
 "Language-Team: Greek <https://l10n.elementaryos.org/projects/wingpanel/"
@@ -13,19 +13,19 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.5\n"
 
-#: src/Indicator.vala:106
+#: src/Indicator.vala:97
 msgid "Night Light is on"
 msgstr "Ο Νυχτερινός φωτισμός είναι ενεργός"
 
-#: src/Indicator.vala:107
+#: src/Indicator.vala:98
 msgid "Middle-click to snooze"
 msgstr "Μεσαίο κλικ για αναβολή"
 
-#: src/Indicator.vala:110
+#: src/Indicator.vala:101
 msgid "Night Light is snoozed"
 msgstr ""
 
-#: src/Indicator.vala:111
+#: src/Indicator.vala:102
 msgid "Middle-click to enable"
 msgstr "Μεσαίο κλικ για ενεργοποίηση"
 
