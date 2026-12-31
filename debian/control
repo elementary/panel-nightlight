@@ -18,5 +18,5 @@ Architecture: any
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Enhances: wingpanel
 Description: WingPanel Nightlight Indicator
- WingPanel nightlight Indicator
+ Easily snooze or adjust the temperature of Night Light from the Panel
 
