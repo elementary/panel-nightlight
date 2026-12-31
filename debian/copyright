@@ -1,39 +1,25 @@
-This work was packaged for Debian by:
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: io.elementary.panel.nightlight
+Source: https://github.com/elementary/panel-nightlight
 
-    elementary, Inc. <builds@elementary.io>
+Files: *
+Copyright: 2015 Philip Scott <felescoto95@gmail.com>
+           2017-2027 elementary, Inc. <builds@elementary.io>
+License: GPL-2.0+
 
-It was downloaded from:
-
-    https://github.com/elementary/panel-nightlight
-
-Upstream Author(s):
-
-    Philip Scott <felescoto95@gmail.com>
-
-Copyright:
-
-    Copyright 2017-2020 elementary, Inc. (https://elementary.io)
-
-License:
-
-    This program is free software: you can redistribute it and/or modify
-    it under the terms of the GNU General Public License as published by
-    the Free Software Foundation, either version 2 of the License, or
-    (at your option) any later version.
-
-    This package is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU General Public License for more details.
-
-    You should have received a copy of the GNU General Public License
-    along with this program. If not, see <http://www.gnu.org/licenses/>.
-
-On Debian systems, the complete text of the GNU General
-Public License version 3 can be found in "/usr/share/common-licenses/GPL-3".
-
-The Debian packaging is:
-
-    Copyright 2017-2025 elementary, Inc. (https://elementary.io)
-
-and is licensed under the GPL version 3, see above.
+License: GPL-2.0+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <https://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU General
+ Public License version 2 can be found in "/usr/share/common-licenses/GPL-2".
