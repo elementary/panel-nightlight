@@ -3,7 +3,6 @@ Section: x11
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
 Build-Depends: debhelper-compat (= 13),
-               libgirepository1.0-dev,
                libglib2.0-dev,
                libgranite-7-dev,
                libgtk-4-dev,
