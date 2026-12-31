@@ -15,7 +15,7 @@ Homepage: https://github.com/elementary/panel-nightlight
 Package: io.elementary.panel.nightlight
 Architecture: any
 Depends: ${misc:Depends}, ${shlibs:Depends}
-Enhances: wingpanel
+Enhances: io.elementary.wingpanel
 Description: WingPanel Nightlight Indicator
  Easily snooze or adjust the temperature of Night Light from the Panel
 
